@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BookStore>
+  <Book>
+    <ISBN>9213654</ISBN>
+    <Title>قواعد اللغة العربية </Title>
+    <Edition>5</Edition>
+    <CopyRight>@1998</CopyRight>
+    <Price>130</Price>
+    <Language>Arabic</Language>
+    <Cover>img/rulesimages.png</Cover>
+  </Book>
+  <Book>
+    <ISBN>98754123</ISBN>
+    <Title>Arabic Rules </Title>
+    <Edition>10</Edition>
+    <CopyRight>@1990</CopyRight>
+    <Price>80</Price>
+    <Language>Arabic</Language>
+    <Cover>img/rulesimages.png</Cover>
+  </Book>
+</BookStore>
